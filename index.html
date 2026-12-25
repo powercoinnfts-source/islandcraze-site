@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Island Craze — Free Island-Building Board Game for iPhone &amp; Android</title>
+    <meta
+      name="description"
+      content="Play Island Craze free on iPhone and Android. Roll the dice around a 40-tile board, build and upgrade your tropical island, unlock landmarks, and keep expanding."
+    />
+    <meta name="theme-color" content="#0b1d35" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="application-name" content="Island Craze" />
+    <meta name="apple-mobile-web-app-title" content="Island Craze" />
+    <link rel="canonical" href="https://islandcraze.app" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png" />
+    <link rel="icon" href="/favicon-192.png" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/assets/board-320.webp" as="image" type="image/webp" imagesrcset="/assets/board-320.webp 320w, /assets/board-420.webp 420w, /assets/board-560.webp 560w" imagesizes="(max-width: 759px) 168px, 360px" />
+    <link rel="stylesheet" href="/styles.css" />
+
+    <meta property="og:title" content="Island Craze" />
+    <meta
+      property="og:description"
+      content="Free island-building board game for iPhone and Android. Roll a 40-tile board, build your tropical island, and unlock landmarks."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://islandcraze.app" />
+    <meta property="og:image" content="https://islandcraze.app/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Island Craze app icon showing a pirate ship beside a tropical island harbour" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:site_name" content="Island Craze" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Island Craze" />
+    <meta
+      name="twitter:description"
+      content="Free island-building board game for iPhone and Android. Roll a 40-tile board, build your tropical island, and unlock landmarks."
+    />
+    <meta name="twitter:image" content="https://islandcraze.app/og.jpg" />
+    <meta name="twitter:image:alt" content="Island Craze app icon showing a pirate ship beside a tropical island harbour" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["VideoGame", "SoftwareApplication"],
+            "@id": "#island-craze",
+            "name": "Island Craze",
+            "url": "https://islandcraze.app",
+            "alternateName": "Island Rush",
+            "description": "Island Craze is a free island-building board game for iPhone and Android. Roll the dice around a 40-tile board, build and upgrade your tropical island, unlock landmarks, and keep expanding.",
+            "applicationCategory": "GameApplication",
+            "genre": ["Board Game", "Strategy"],
+            "operatingSystem": "iOS, Android, Web",
+            "gamePlatform": ["iPhone", "Android", "Web"],
+            "playMode": "SinglePlayer",
+            "inLanguage": "en-GB",
+            "image": "https://islandcraze.app/og.jpg",
+            "screenshot": [
+              "https://islandcraze.app/assets/board.jpg",
+              "https://islandcraze.app/assets/island.jpg",
+              "https://islandcraze.app/assets/raid.jpg"
+            ],
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "GBP",
+              "availability": "https://schema.org/InStock"
+            },
+            "downloadUrl": [
+              "https://apps.apple.com/app/id6850542974",
+              "https://island-craze.powercoinnfts.workers.dev"
+            ],
+            "installUrl": [
+              "https://apps.apple.com/app/id6850542974",
+              "https://island-craze.powercoinnfts.workers.dev"
+            ],
+            "publisher": {
+              "@type": "Person",
+              "name": "Liam Thompson"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is Island Craze free to play?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Island Craze is free to download and play on iPhone and on Android or the web. Optional gem packs are available as in-app purchases on the iPhone App Store."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I play on Android?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Open Island Craze in Chrome on your Android phone, then add it to your home screen. It launches full-screen like an app. You can also play straight in the browser."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I play on iPhone?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Download Island Craze from the App Store and open it on your iPhone. It is designed for iPhone and requires iOS 16 or later."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need an account?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Island Craze does not ask for your real name, email address, or contacts. Game progress is stored on this device, so you can start playing straight away."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <script>
+      (function () {
+        var ua = navigator.userAgent || "";
+        var iOS =
+          /iPhone|iPad|iPod/i.test(ua) ||
+          (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+        document.documentElement.classList.add(iOS ? "device-ios" : "device-other");
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#top" aria-label="Island Craze home">
+          <picture>
+            <source srcset="/assets/icon-72.webp" type="image/webp" />
+            <img src="/favicon-48.png" width="36" height="36" alt="" />
+          </picture>
+          <span>Island Craze</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#how-to-play">How to play</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#android-install">Android install</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Free island-building board game</p>
+            <h1 id="hero-title">Island Craze</h1>
+            <p class="hero-lead">
+              Roll the dice around a 40-tile board, build and upgrade your tropical island, unlock landmarks, and keep expanding.
+            </p>
+          </div>
+          <div class="hero-phones" aria-label="Island Craze gameplay">
+            <figure class="phone">
+              <picture>
+                <source type="image/webp" srcset="/assets/board-320.webp 320w, /assets/board-420.webp 420w, /assets/board-560.webp 560w" sizes="(max-width: 759px) 168px, 360px" />
+                <img
+                  src="/assets/board.jpg"
+                  width="420"
+                  height="911"
+                  alt="Island Craze 40-tile board with the island, houses, harbour, and landmarks in the middle"
+                  fetchpriority="high"
+                />
+              </picture>
+              <figcaption>40-tile board</figcaption>
+            </figure>
+            <figure class="phone">
+              <picture>
+                <source type="image/webp" srcset="/assets/island-320.webp 320w, /assets/island-420.webp 420w, /assets/island-560.webp 560w" sizes="(max-width: 759px) 168px, 360px" />
+                <img
+                  src="/assets/island.jpg"
+                  width="420"
+                  height="911"
+                  alt="Built-up Island Craze island with houses, walls, harbour, and lighthouse in the middle"
+                />
+              </picture>
+              <figcaption>Your island</figcaption>
+            </figure>
+          </div>
+          <div class="hero-cta">
+            <div class="cta-row" role="group" aria-label="Download Island Craze">
+              <a
+                class="btn btn-ios"
+                href="https://island-craze.powercoinnfts.workers.dev"
+              >
+                <span class="btn-kicker">Play Free Now</span>
+                <span class="btn-label">Play &amp; Add to Home Screen (Web)</span>
+                <span class="btn-hint">Works on iPhone &amp; Android right now</span>
+              </a>
+              <span
+                class="btn btn-android"
+                aria-disabled="true"
+                style="opacity: 0.72; cursor: default;"
+              >
+                <span class="btn-kicker">iPhone App Store</span>
+                <span class="btn-label">Coming Soon to the App Store</span>
+                <span class="btn-hint">Waiting on Apple review — play free on web now</span>
+              </span>
+            </div>
+            <p class="device-note" id="device-note">Play the free web version now and add it to your Home Screen — the App Store version is coming soon.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="how-to-play" aria-labelledby="how-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">How to play</p>
+            <h2 id="how-title">Build your harbour, one roll at a time</h2>
+            <p>
+              Island Craze is a family game of harbours and dice. Circle the board, grow your island, and keep the adventure going.
+            </p>
+          </div>
+          <div class="feature-grid">
+            <article class="card">
+              <img class="card-icon" src="/assets/dice-icon.webp" width="72" height="72" alt="" loading="lazy" decoding="async" />
+              <h3>Roll &amp; Race Around a 40-Tile Board</h3>
+              <p>Collect coins, land on rent, and meet lucky events as you race around the 40-tile board.</p>
+            </article>
+            <article class="card">
+              <img class="card-icon card-icon-wide" src="/assets/island-icon.webp" width="88" height="88" alt="" loading="lazy" decoding="async" />
+              <h3>Build &amp; Upgrade Your Own Island</h3>
+              <p>Place and upgrade Houses, Lighthouses, Harbour, Cove Bell, and island landmarks on lush green island land.</p>
+            </article>
+            <article class="card">
+              <img class="card-icon" src="/assets/coin-icon.webp" width="72" height="72" alt="" loading="lazy" decoding="async" />
+              <h3>Endless Progression</h3>
+              <p>Max out all 5 landmarks to complete each board, then keep building as the next harbour opens.</p>
+            </article>
+            <article class="card">
+              <img class="card-icon" src="/assets/palm-icon.webp" width="72" height="72" alt="" loading="lazy" decoding="async" />
+              <h3>Play Anywhere — Free on iPhone &amp; Android</h3>
+              <p>Enjoy a full-screen app experience on the iPhone App Store, or add Island Craze straight to your Android home screen.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="screenshots" aria-labelledby="screenshots-title">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">In-game</p>
+            <h2 id="screenshots-title">In-Game Screenshots</h2>
+            <p>Real Island Craze screens from the board, the built-up island, and a harbour raid.</p>
+          </div>
+          <div class="shot-grid">
+            <figure class="phone">
+              <picture>
+                <source type="image/webp" srcset="/assets/board-320.webp 320w, /assets/board-420.webp 420w, /assets/board-560.webp 560w" sizes="(max-width: 759px) 280px, 360px" />
+                <img
+                  src="/assets/board.jpg"
+                  width="420"
+                  height="911"
+                  alt="Island Craze board screen showing the 40-tile track around the island and buildings"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption>Roll around the 40-tile board</figcaption>
+            </figure>
+            <figure class="phone">
+              <picture>
+                <source type="image/webp" srcset="/assets/island-320.webp 320w, /assets/island-420.webp 420w, /assets/island-560.webp 560w" sizes="(max-width: 759px) 280px, 360px" />
+                <img
+                  src="/assets/island.jpg"
+                  width="420"
+                  height="911"
+                  alt="Island Craze island screen with houses, walls, harbour, and lighthouse in the middle"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption>Build and upgrade your island</figcaption>
+            </figure>
+            <figure class="phone">
+              <picture>
+                <source type="image/webp" srcset="/assets/raid-320.webp 320w, /assets/raid-420.webp 420w, /assets/raid-560.webp 560w" sizes="(max-width: 759px) 280px, 360px" />
+                <img
+                  src="/assets/raid.jpg"
+                  width="420"
+                  height="911"
+                  alt="Island Craze raid screen with a rival island and crew ready to land"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <figcaption>Raid a rival harbour</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="android-install" aria-labelledby="android-title">
+        <div class="wrap install-grid">
+          <div>
+            <p class="eyebrow">Android / Web</p>
+            <h2 id="android-title">Add to Home Screen on Android</h2>
+            <p class="section-lead">
+              Island Craze installs like a real app in seconds. Open the free Android / Web game, then pin it to your home screen.
+            </p>
+            <ol class="steps">
+              <li>
+                <span class="step-num">1</span>
+                <div>
+                  <h3>Open Island Craze in Chrome</h3>
+                  <p>Tap <a href="https://island-craze.powercoinnfts.workers.dev">Play &amp; Install on Android / Web</a> and wait for the game to load.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div>
+                  <h3>Open the Chrome menu</h3>
+                  <p>Tap the three-dot menu in the top-right corner of Chrome.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div>
+                  <h3>Add to Home screen</h3>
+                  <p>Tap <strong>Add to Home screen</strong> or <strong>Install app</strong>, then confirm. Island Craze appears on your home screen and opens full-screen.</p>
+                </div>
+              </li>
+            </ol>
+            <a class="btn btn-android btn-inline" href="https://island-craze.powercoinnfts.workers.dev">
+              <span class="btn-label">Play &amp; Install on Android / Web (Free)</span>
+            </a>
+          </div>
+          <figure class="phone install-phone">
+            <picture>
+              <source type="image/webp" srcset="/assets/island-320.webp 320w, /assets/island-420.webp 420w, /assets/island-560.webp 560w" sizes="(max-width: 759px) 280px, 360px" />
+              <img
+                src="/assets/island.jpg"
+                width="420"
+                height="911"
+                alt="Island Craze island screen ready to play from an Android home screen"
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+            <figcaption>Play full-screen from your home screen</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faq-title">
+        <div class="wrap faq-wrap">
+          <div class="section-head">
+            <p class="eyebrow">FAQ</p>
+            <h2 id="faq-title">Questions before you set sail</h2>
+          </div>
+          <div class="faq-list">
+            <details open>
+              <summary>Is Island Craze free to play?</summary>
+              <p>Yes. Island Craze is free to download and play on iPhone and on Android or the web. Optional gem packs are available as in-app purchases on the iPhone App Store.</p>
+            </details>
+            <details>
+              <summary>How do I play on Android?</summary>
+              <p>Open Island Craze in Chrome on your Android phone, then add it to your home screen. It launches full-screen like an app. You can also play straight in the browser.</p>
+            </details>
+            <details>
+              <summary>How do I play on iPhone?</summary>
+              <p>Download Island Craze from the App Store and open it on your iPhone. It is designed for iPhone and requires iOS 16 or later.</p>
+            </details>
+            <details>
+              <summary>Do I need an account?</summary>
+              <p>No. Island Craze does not ask for your real name, email address, or contacts. Game progress is stored on this device, so you can start playing straight away.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section closer" aria-labelledby="closer-title">
+        <div class="wrap closer-card">
+          <h2 id="closer-title">Ready to raise your island?</h2>
+          <p>Download Island Craze on iPhone, or play and install it free on Android and the web.</p>
+          <div class="cta-row" role="group" aria-label="Download Island Craze">
+            <a class="btn btn-ios" href="https://island-craze.powercoinnfts.workers.dev">
+              <span class="btn-kicker">iPhone</span>
+              <span class="btn-label">Download on iPhone (App Store)</span>
+              <span class="btn-hint">Recommended for this device</span>
+            </a>
+            <a class="btn btn-android" href="https://island-craze.powercoinnfts.workers.dev">
+              <span class="btn-kicker">Android / Web</span>
+              <span class="btn-label">Play &amp; Install on Android / Web (Free)</span>
+              <span class="btn-hint">Recommended for this device</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p class="footer-brand">Island Craze</p>
+        <nav aria-label="Footer">
+          <a href="https://island-craze.powercoinnfts.workers.dev/privacy">Privacy Policy</a>
+          <a href="https://island-craze.powercoinnfts.workers.dev/support">Support</a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
