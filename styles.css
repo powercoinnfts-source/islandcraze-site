@@ -186,7 +186,7 @@ a:hover {
   grid-column: 1 / -1;
 }
 
-.hero-phones {
+.hero-pedro {
   order: 3;
   display: flex;
   justify-content: center;
@@ -585,7 +585,7 @@ details p {
     grid-row: 1;
   }
 
-  .hero-phones {
+  .hero-pedro {
     order: 2;
     grid-column: 2;
     grid-row: 1;
@@ -599,7 +599,7 @@ details p {
     margin-top: 4px;
   }
 
-  .hero-phones .phone {
+  .hero-pedro .phone {
     width: 210px;
   }
 
@@ -630,11 +630,11 @@ details p {
     margin-top: 4px;
   }
 
-  .hero-phones {
+  .hero-pedro {
     margin-top: 8px;
   }
 
-  .hero-phones .phone {
+  .hero-pedro .phone {
     width: min(42vw, 168px);
   }
 
@@ -654,5 +654,113 @@ details p {
 
   .btn {
     transition: none;
+  }
+}
+
+.pedro-call {
+  margin: 12px 0 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: clamp(1.35rem, 5.4vw, 2rem);
+  line-height: 1.15;
+  color: var(--gold);
+}
+
+.hero-pedro {
+  display: flex;
+  justify-content: center;
+}
+
+.pedro-figure {
+  position: relative;
+  margin: 0;
+  width: min(100%, 420px);
+}
+
+.pedro-figure picture,
+.pedro-figure picture img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pedro-figure picture img {
+  border-radius: 28px;
+  border: 2px solid rgba(240, 193, 75, 0.45);
+  box-shadow: var(--shadow);
+  object-fit: cover;
+  background: #0b3a55;
+}
+
+.pedro-badge {
+  position: absolute;
+  left: -10px;
+  bottom: 14px;
+  width: 88px;
+  height: 88px;
+  border-radius: 22px;
+  border: 3px solid var(--gold);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+  object-fit: cover;
+  background: #0b1d35;
+}
+
+@media (max-width: 759px) {
+  .hero-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(132px, 46%);
+    align-items: center;
+    column-gap: 12px;
+    row-gap: 16px;
+  }
+
+  .hero-copy {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .hero-pedro {
+    grid-column: 2;
+    grid-row: 1;
+    order: 2;
+    align-self: end;
+  }
+
+  .hero-cta {
+    grid-column: 1 / -1;
+    order: 3;
+  }
+
+  .pedro-figure {
+    width: 100%;
+  }
+
+  .pedro-badge {
+    width: 58px;
+    height: 58px;
+    left: -6px;
+    bottom: 8px;
+    border-radius: 14px;
+    border-width: 2px;
+  }
+
+  .hero-lead {
+    font-size: 0.95rem;
+  }
+}
+
+@media (min-width: 980px) {
+  .hero-pedro {
+    order: 2;
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  .pedro-figure {
+    width: 400px;
+  }
+
+  .pedro-badge {
+    width: 112px;
+    height: 112px;
   }
 }
