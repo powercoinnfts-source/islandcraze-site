@@ -1,5 +1,5 @@
 (function () {
   var note = document.getElementById("device-note");
   if (!note) return;
-  note.textContent = "Play the free web version now and add it to your Home Screen — the App Store version is coming soon.";
+  note.textContent = "On iPhone, download Island Craze from the App Store. On Android, play the free web version and add it to your Home Screen.";
 })();
